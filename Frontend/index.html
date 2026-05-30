@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notes Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Notes Manager</h1>
+
+    <!-- Add Note -->
+    <form id="noteForm">
+      <input type="text" id="title" placeholder="Note Title" required>
+      <textarea id="content" placeholder="Your note..." required></textarea>
+      <button type="submit">Add Note</button>
+    </form>
+
+    <!-- 🔍 Search -->
+    <input type="text" id="search" placeholder="Search notes...">
+
+    <h2>Your Notes</h2>
+    <div id="notesList"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
